@@ -1,2 +1,3 @@
-systemd enable jotoapp~
-mjpg_streamer.sh自動起動
+# systemd enable jotoapp~
+# mjpg_streamer.sh自動起動
+##  /etc/rc.localコメントアウト
